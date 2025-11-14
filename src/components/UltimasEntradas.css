@@ -1,0 +1,351 @@
+/* Estilos para UltimasEntradas */
+
+.banner-title-container {
+  position: absolute;
+  top: 55%;
+  left: 10%;
+  transform: translateY(-50%);
+  text-align: left;
+  width: 80%;
+  z-index: 2;
+  padding: 2rem;
+  max-width: 1200px;
+}
+
+.banner-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  letter-spacing: 0.5px;
+  margin: 0;
+  padding: 0;
+  line-height: 1.1;
+  max-width: 450px; /* Ajustado para coincidir con el párrafo */
+  text-align: left;
+  display: block;
+}
+
+.banner-title .highlight {
+  color: #46d1f0;
+  margin: 0 3px;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+/* Asegurando que el texto se ajuste en pantallas pequeñas */
+@media (max-width: 1200px) {
+  .banner-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .banner-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-title-container {
+    top: 70%; /* Bajamos el contenedor un 20% más */
+    padding-top: 1.5rem; /* Aumentado el espacio superior */
+  }
+  
+  .banner-title {
+    font-size: 1.2rem !important; /* Tamaño más pequeño para móviles */
+    white-space: normal;
+    line-height: 1.3;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left !important; /* Asegura la alineación a la izquierda */
+  }
+  
+  .banner-subtitle {
+    font-size: 0.8rem !important; /* Tamaño más pequeño para el subtítulo en móviles */
+    line-height: 1.4;
+    margin-top: 0.5rem !important;
+  }
+  
+  .banner-title .highlight {
+    white-space: normal;
+  }
+}
+
+.banner-subtitle {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  max-width: 400px; /* Reducido para mejor equilibrio */
+  margin-top: 1.2rem;
+}
+
+.banner-subtitle p {
+  margin-bottom: 1rem;
+}
+
+.banner-subtitle p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-section.ultimas-entradas-hero-bg {
+  position: relative;
+}
+
+.ultimas-entradas-section {
+  width: 100vw;
+  margin: 48px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ultimas-entradas-title {
+  font-size: 2.4rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap; /* Permitir que se ajuste en móviles */
+  line-height: 1.2;
+}
+
+.ultimas-entradas-title-highlight {
+  color: #46d1f0;
+  font-weight: 700;
+}
+
+/* Estilos base para desktop */
+.ultimas-entradas-buttons {
+  display: flex;
+  gap: 16px;
+  margin: 32px auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+/* Estilos específicos para el título en móviles */
+@media (max-width: 768px) {
+  .ultimas-entradas-title {
+    font-size: 1.8rem;
+    gap: 6px; /* Reducir el espacio entre palabras */
+    margin-bottom: 16px;
+  }
+  
+  .ultimas-entradas-title-highlight {
+    white-space: nowrap; /* Evitar que "marca" se separe */
+  }
+}
+
+@media (max-width: 480px) {
+  .ultimas-entradas-title {
+    font-size: 1.5rem;
+    gap: 4px; /* Espacio aún más pequeño en móviles muy pequeños */
+    line-height: 1.3;
+  }
+}
+
+/* Estilos para tablet */
+@media (max-width: 1200px) and (min-width: 769px) {
+  .ultimas-entradas-buttons {
+    flex-wrap: wrap;
+    justify-content: center; /* Centrar en tablets */
+    gap: 16px;
+    padding: 0 16px;
+    margin: 32px 0;
+    max-width: 100%;
+  }
+}
+
+/* Estilos para móvil */
+@media (max-width: 768px) {
+  .ultimas-entradas-buttons {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 0 16px 16px 16px;
+    margin: 32px 0;
+    max-width: 100%;
+  }
+  
+  .ultimas-entradas-buttons::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.ultimas-entradas-btn {
+  border: 2px solid #000000;
+  border-radius: 32px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #000000;
+  background: transparent;
+  cursor: pointer;
+  min-width: 140px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.ultimas-entradas-btn:hover {
+  background-color: #46d1f0;
+  border-color: #46d1f0;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.ultimas-entradas-btn.active {
+  background-color: #46d1f0;
+  border-color: #46d1f0;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Estilos responsivos */
+@media (max-width: 992px) {
+  .ultimas-entradas-buttons {
+    gap: 12px;
+  }
+  
+  .ultimas-entradas-btn {
+    min-width: auto;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .ultimas-entradas-buttons {
+    gap: 8px;
+    padding: 0 16px 12px 16px;
+  }
+  
+  .ultimas-entradas-btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+.ultimas-entradas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+  margin: 32px 0 32px 0;
+  justify-content: center;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Asegurar que las tarjetas mantengan un ancho consistente */
+.ultimas-entradas-card {
+  max-width: 400px; /* Ajusta este valor según sea necesario */
+  margin: 0 auto; /* Centrar la tarjeta cuando hay pocas */
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 2px 16px #0001;
+  padding: 0 0 24px 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 370px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+}
+
+.ultimas-entradas-card-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+.ultimas-entradas-card-content {
+  padding: 24px;
+}
+
+.ultimas-entradas-card-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.ultimas-entradas-card-title-highlight {
+  color: #46d1f0;
+  font-weight: 400;
+}
+
+.ultimas-entradas-card-desc {
+  font-size: 0.98rem;
+  color: #7D7D7D;
+  margin-bottom: 12px;
+}
+
+.ultimas-entradas-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ultimas-entradas-main {
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ultimas-entradas-main-content {
+  text-align: center;
+}
+
+.ultimas-entradas-hero-bg {
+  background-image: url('/src/assets/images/image4.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 1024px) {
+  .ultimas-entradas-main {
+    min-height: 100vh;
+    align-items: flex-start;
+    padding-top: 15vh;
+  }
+  
+  .ultimas-entradas-hero-bg {
+    background-image: url('/src/assets/images/image4movil.png');
+    background-position: top center;
+  }
+}

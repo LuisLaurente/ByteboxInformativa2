@@ -1,0 +1,171 @@
+.hardware-section {
+  max-width: 1400px;
+  margin: 40px 0 60px 0;
+  padding: 40px 2px 30px 2px;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+.hardware-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.9rem;
+  font-weight: 400;
+  margin: 30px 0 20px 0;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+.hardware-title .light {
+  color: #7a8ca8;
+  font-weight: 400;
+  font-family: 'Orbitron', sans-serif;
+}
+.hardware-title .bold {
+  color: #46d1f0;
+  font-weight: 400;
+  font-family: 'Orbitron', sans-serif;
+}
+.hardware-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.15rem;
+  color: #232323;
+  margin-bottom: 24px;
+  font-weight: 400;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hardware-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+  margin: 0;
+  padding: 0 2px 0 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.hardware-card {
+  background-size: cover;
+  background-position: center;
+  border-radius: 36px;
+  width: 100%;
+  height: 380px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  box-shadow: none;
+  border: none;
+  overflow: hidden;
+  padding-top: 20px;
+}
+.hardware-card-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  width: 100%;
+  text-align: center;
+  padding: 16px 0;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+@media (max-width: 1200px) {
+  .hardware-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  .hardware-card {
+    height: 240px;
+  }
+  .hardware-card-title {
+    font-size: 1.4rem;
+    padding: 12px 8px;
+  }
+}
+@media (max-width: 992px) {
+  .hardware-section {
+    padding: 30px 15px;
+    text-align: left;
+  }
+  
+  .hardware-title {
+    text-align: left;
+    padding-left: 5px;
+    font-size: 1.3rem;
+    margin: 8px 0 5px 0;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+  
+  .hardware-subtitle {
+    text-align: left;
+    padding-left: 5px;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    max-width: 100%;
+  }
+  
+  .hardware-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0 5px;
+  }
+  
+  .hardware-card {
+    height: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hardware-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 10px;
+    padding: 0 10px 16px 10px;
+    margin: 0 -10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .hardware-card {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+    height: 180px;
+  }
+  
+  .hardware-grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hardware-card {
+    flex: 0 0 85%;
+    max-width: 300px;
+    height: 360px;
+    scroll-snap-align: center;
+    margin: 0;
+    border-radius: 20px;
+    min-width: 0;
+  }
+  
+  .hardware-card:first-child {
+    margin-left: 8px;
+  }
+  
+  .hardware-card:last-child {
+    margin-right: 8px;
+  }
+  
+  .hardware-card-title {
+    font-size: 1.4rem;
+    padding: 16px 0;
+    border-radius: 0 0 20px 20px;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .hardware-grid {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "images": [
+    {
+      "url": "https://p3-ofp.static.pub/ShareResource/560x450/SSNP/New_Legion_Logo_Update/GXD0T69864/GXD0T69864-560x450-01.png",
+      "alt": "Audífono Lenovo"
+    },
+    {
+      "url": "https://p4-ofp.static.pub//fes/cms/2023/10/04/rzpg782lodgzjkvabnm84oj9f0rg49912761.png",
+      "alt": "monirtor gamer"
+    },
+    {
+      "url": "https://p1-ofp.static.pub//fes/cms/2025/07/04/bfwsp488e56dxko2bd9jhindnynb2p906644.png",
+      "alt": "Lapto Gamer"
+    },
+    {
+      "url": "https://p1-ofp.static.pub//fes/cms/2025/02/27/xt4br9b05n06wnzpeepoqos2ngdim5248577.png",
+      "alt": "My lenovo Laptop"
+    },
+    {
+      "url": "https://p3-ofp.static.pub//fes/cms/2025/04/10/97f6zkv43untfm8ujz4rl7fzpiz9hq900643.png",
+      "alt": "Android Idea Tab Series Tablets"
+    }
+  ],
+  "alianzasImages": [
+    {
+      "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "alt": "Amplíe su alcance - Edificios corporativos"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "alt": "Aumente sus ingresos - Crecimiento de negocios"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "alt": "Amplíe su empresa - Estrategia empresarial"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "alt": "Conectar con empresas líderes - Reunión de negocios"
+    }
+  ],
+  
+  "cards": [
+    {
+      "title": "Amplíe su alcance",
+      "desc": "Acceda a clientes de todo el mundo sin barreras logísticas",
+      "dark": true
+    },
+    {
+      "title": "Aumente sus ingresos",
+      "desc": "Intégrese en nuestra plataforma y añada valor con sus servicios",
+      "dark": false
+    },
+    {
+      "title": "Amplíe su empresa",
+      "desc": "Crezca con una solución de confianza que agiliza la gestión del hardware para empresas de todos los tamaños",
+      "dark": true
+    },
+    {
+      "title": "Conectar con empresas líderes",
+      "desc": "Trabaja con empresas tecnológicas, fintechs y organizaciones multinacionales que buscan soluciones eficientes y sostenibles",
+      "dark": false
+    }
+  ],
+  
+  "partners": [],
+  
+  "recentEntries": [
+    {
+      "url": "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/apple_mrw43ll_a_16_macbook_pro_m3_1698708650_1793621.jpg",
+      "alt": "MacBook Pro Apple"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/apple_mba13m306sg_13_macbook_air_m3_1709559100_1815041.jpg",
+      "alt": "MacBook Air Apple"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1690206335_IMG_2046257.jpg",
+      "alt": "Lenovo ThinkPad"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1734970067_IMG_2400286.jpg",
+      "alt": "Lenovo Laptop"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1741882425_IMG_2452140.jpg",
+      "alt": "HP Laptop"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1722515159_IMG_2304126.jpg",
+      "alt": "HP Notebook"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1750426268_IMG_2515155.jpg",
+      "alt": "Dell Laptop"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1480356082_IMG_714638.jpg",
+      "alt": "Dell XPS"
+    },
+    {
+      "url": "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/msi_raider_a18_hx_a9wig_082us_18_raider_a18_hx_1740481538_1878908.jpg",
+      "alt": "MSI Gaming Laptop"
+    },
+    {
+      "url": "https://static.bhphoto.com/images/multiple_images/images500x500/1725574638_IMG_2330929.jpg",
+      "alt": "MSI Laptop"
+    }
+  ]
+}

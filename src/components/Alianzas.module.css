@@ -1,0 +1,616 @@
+.alianzasMain {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.alianzasTitle {
+  font-family: var(--font-heading, 'Orbitron', sans-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+  color: #1B1B1B; /* dark primary text */
+}
+
+.alianzasTitleHighlight {
+  color: #46d1f0; /* brand accent */
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.alianzasDesc {
+  max-width: 700px;
+  text-align: center;
+  margin: 0 auto 32px auto;
+  font-size: 1.15rem;
+  color: #1B1B1B;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Hero Section Styles */
+.heroSection {
+  position: relative;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/src/assets/images/alianzas.png') no-repeat center center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+}
+
+/* Mobile Hero Section */
+@media screen and (max-width: 768px) {
+  .heroSection {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/src/assets/images/alianzasmovil.png') no-repeat center/cover !important;
+    background-size: cover !important;
+    -webkit-background-size: cover !important;
+    -moz-background-size: cover !important;
+    -o-background-size: cover !important;
+    background-attachment: scroll !important;
+    min-height: 100vh;
+    width: 100%;
+    height: auto;
+    padding: 250px 0 60px;
+    margin-top: 0;
+  }
+  
+  .heroContent {
+    padding: 0 2rem;
+    text-align: left;
+    margin: 0 0 0 1rem !important;
+    max-width: 90% !important;
+    position: relative;
+    top: -30px;
+  }
+  
+  .heroTitle {
+    font-size: 1.8rem !important;
+    line-height: 1.2;
+    text-align: left !important;
+    margin: 0 0 1.5rem 0 !important;
+    width: 100%;
+    font-weight: 600;
+  }
+  
+  .heroDescription {
+    font-size: 1rem !important;
+    max-width: 100% !important;
+    margin: 0 0 2.5rem 0 !important;
+    text-align: left !important;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+  }
+}
+
+.heroContent {
+  max-width: 650px;
+  margin: 0 0 0 1%;
+  padding: 2rem 0 1rem 0;
+  position: relative;
+  z-index: 2;
+  width: 95%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  min-height: 50vh;
+  justify-content: flex-start;
+  margin-top: 5%;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  color: #FFFFFF !important;
+  max-width: 800px;
+  font-family: var(--font-heading, 'Orbitron', sans-serif);
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: none;
+}
+
+.heroHighlight {
+  color: #FFFFFF !important;
+  position: relative;
+  display: inline-block;
+  text-shadow: none;
+  font-family: var(--font-heading, 'Orbitron', sans-serif) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+/* Se eliminó el pseudo-elemento que creaba la línea celeste */
+
+.heroDescription {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #FFFFFF !important;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  text-align: left;
+  letter-spacing: 0.3px;
+  text-shadow: none;
+}
+
+.ctaWrapper {
+  text-align: left;
+  margin: 1rem 0 0 0;
+  width: 100%;
+  z-index: 2;
+  padding-left: 0;
+  position: relative;
+  top: 20px; /* Ajustado a 20px como solicitado */
+}
+
+.heroCta {
+  background: #2e9cb8;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-family: var(--font-heading, 'Orbitron', sans-serif);
+}
+
+.heroCta:hover,
+.heroCta:active,
+.heroCta:focus {
+  background-color: #3bb9d6 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(70, 209, 240, 0.4) !important;
+  opacity: 1 !important;
+  outline: none !important;
+}
+
+.alianzasCards {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.alianzasCard {
+  width: 280px;
+  min-height: 380px;
+  border-radius: 24px;
+  color: #fff;
+  box-shadow: 0 2px 16px 0 rgba(0,0,0,0.10);
+  position: relative;
+  margin-bottom: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background-color: #232323;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.alianzasOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  z-index: 2;
+  padding: 32px 24px;
+}
+
+.alianzasCardTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-align: center;
+  color: #FFFFFF;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.alianzasCardDesc {
+  font-size: 1.08rem;
+  margin: 0;
+  text-align: center;
+}
+
+.alianzasBtn {
+  background: linear-gradient(90deg, #00B4D8 0%, #1B1B1B 100%);
+  color: #fff;
+  border: none;
+  border-radius: 32px;
+  padding: 16px 48px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 16px;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.alianzasBtn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1B1B1B 0%, #00B4D8 100%);
+  transition: opacity 0.5s ease-in-out;
+  opacity: 0;
+  z-index: -1;
+}
+
+.alianzasBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 180, 216, 0.4);
+}
+
+.alianzasBtn:hover::before {
+  opacity: 1;
+}
+
+.alianzasBtnLink {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alianzasBtnLink:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Technology Showcase Section */
+.techShowcase {
+  display: flex;
+  flex-direction: column;
+  padding: 4rem 2rem;
+  background-color: #fff;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .techShowcase {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6rem 4rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .techShowcase {
+    padding: 6rem 8rem;
+  }
+}
+
+.techContent {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .techContent {
+    width: 45%;
+    text-align: left;
+    margin-bottom: 0;
+    padding-right: 2rem;
+  }
+}
+
+.techTitle {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1B1B1B;
+  line-height: 1.2;
+}
+
+.techDescription {
+  color: #4B5563;
+  margin-bottom: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.techButton {
+  padding: 0.5rem 1.5rem;
+  border: 2px solid #1B1B1B;
+  border-radius: 9999px;
+  background-color: transparent;
+  color: #1B1B1B;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.techButton:hover {
+  background-color: #1B1B1B;
+  color: #fff;
+}
+
+.techImageContainer {
+  width: 100%;
+  position: relative;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .techImageContainer {
+    width: 50%;
+    margin-top: 0;
+  }
+}
+
+.techImage {
+  width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.statsBox {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: #10B981;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-top-right-radius: 0.5rem;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.partnersSection {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.partnersTitle {
+  font-size: 2.4rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 8px;
+  color: #1B1B1B;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.partnersTitleHighlight {
+  color: #46d1f0;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.partnersDesc {
+  max-width: 700px;
+  text-align: center;
+  margin: 0 auto 32px auto;
+  font-size: 1.1rem;
+  color: #1B1B1B;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.partnersGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+}
+
+.partnerCard {
+  background: #d1cdcd6b;
+  border-radius: 28px;
+  border: 6px solid #ededed;
+  width: 400px;
+  min-height: 446px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 16px 0 rgba(0,0,0,0.06);
+  margin-bottom: 32px;
+  position: relative;
+  padding: 0 0 32px 0;
+}
+
+.partnerLogoBox {
+  width: 100%;
+  height: 212px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 18px;
+  margin: 5px 0 0 0;
+}
+
+.partnerLogo {
+  width: 300px;
+  height: 62px;
+  object-fit: contain;
+  display: block;
+}
+
+.partnerContent {
+  width: 100%;
+  max-height: 198px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 0 24px;
+  margin-top: 12px;
+}
+
+.partnerName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #232323;
+  margin-bottom: 2px;
+}
+
+.partnerNameHighlight {
+  color: #46d1f0;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.partnerDesc {
+  font-size: 1rem;
+  color: #7D7D7D;
+  text-align: left;
+  margin: 0;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.partnerBtn {
+  position: absolute;
+  bottom: -30px;
+  right: 40px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #46d1f0 60%, #232323 100%);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.10);
+  cursor: pointer;
+  transition: background 0.2s;
+  z-index: 2;
+}
+
+.partnerBtn svg {
+  width: 28px;
+  height: 28px;
+  color: #fff;
+  z-index: 10;
+}
+
+.partnerBtnIcon {
+  width: 28px;
+  height: 28px;
+  color: #fff;
+  z-index: 10;
+}
+
+.partnerBtn:hover {
+  background: linear-gradient(135deg, #46d1f0 0%, #0088A8 100%);
+}
+
+@media (max-width: 992px) {
+  /* Ajustes generales para móviles y tablets */
+  .heroContent {
+    padding: 0 20px !important;
+  }
+
+  .heroTitle {
+    font-size: 1.8rem !important;
+    white-space: normal !important;
+    text-align: left !important;
+    line-height: 1.2 !important;
+    margin: 0 0 1.5rem 0 !important;
+    width: 100%;
+    font-weight: 600;
+  }
+
+  .heroSection p {
+    font-size: 1rem !important;
+    text-align: left !important;
+    margin: 0 0 2.5rem 0 !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    line-height: 1.6 !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+
+  .hero-cta {
+    margin: 0 auto !important;
+  }
+
+  .alianzasTitle, 
+  .partnersTitle {
+    font-size: 2rem !important;
+    text-align: center !important;
+    padding: 0 20px !important;
+  }
+
+  .alianzasDesc,
+  .partnersDesc {
+    font-size: 1rem !important;
+    padding: 0 20px !important;
+    text-align: center !important;
+  }
+  
+  /* Mantener el diseño original de las tarjetas */
+  .partnerDesc {
+    text-align: left !important;
+  }
+}
+
+.alianzas-hero-bg {
+  background-image: url('/src/assets/images/alianzas.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} 
